@@ -2,6 +2,8 @@
 
 ![CI](https://github.com/vejjeto/clientvault-portal/actions/workflows/ci.yml/badge.svg)
 
+![Vista previa de ClientVault Portal en modo oscuro](./docs/preview.png)
+
 **Portal de Clientes Multi-Tenant White-Label**, con **Magic Links sin contraseña (HMAC-SHA256)**, checklists documentales mensuales/onboarding, control de acceso **RBAC** y **bitácora de auditoría inmutable (append-only)**.
 
 Diseñado para estudios contables, despachos legales, agencias boutique y consultoras que necesitan recolectar documentación de clientes sin fricción de contraseñas, con marca propia por tenant y trazabilidad auditable.
