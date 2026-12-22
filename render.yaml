@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: clientvault-portal
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: clientvault-portal-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3014"
+      - key: DATABASE_URL
+        value: "file:/app/data/clientvault.db"
+      - key: SESSION_SECRET
+        generateValue: true
